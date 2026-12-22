@@ -27,9 +27,24 @@
 
   <h2>What it reads from Google Calendar, if you connect it</h2>
   <ul>
-    <li>It asks to see your list of calendars and to see events. It cannot add, change or delete anything.</li>
+    <li>It asks to see your list of calendars and to see events. With this permission it cannot add, change or delete anything.</li>
     <li>It reads events only from the calendars you choose, from two months back to six months ahead: their title, time, whether they count as busy, whether you declined, and a link back to Google. It also receives the description, only to leave out its own reminder events, and does not keep it.</li>
     <li>Events are kept in your browser, so they also show without the internet. They are not put into your plan, Drive or backups. Saved with your plan are only your choices: which calendars to show, and for which events, by Google's identifier, you decided whether they take work time. If you choose "Make a task from it", the event's title, date and length become a task in your plan.</li>
+  </ul>
+  <h2>What it writes to Google Calendar, if you turn on time blocks</h2>
+  <ul>
+    <li>It asks to make calendars of its own and to work with the events on them. It makes one, named "Time blocks", and writes the title and time of the blocks you plan from today on. This permission does not cover your other calendars.</li>
+    <li>It reads that calendar back to keep it the same as your plan, and removes a block there when you remove it in the planner. The calendar's identifier is saved with your plan.</li>
+  </ul>
+  <h2>What it reads from Gmail, if you connect it</h2>
+  <ul>
+    <li>It asks to see information about your mail: sender, subject, date and labels. It cannot read the text, and it cannot send, change or delete mail.</li>
+    <li>It reads this only for mail with the labels you choose, starred mail to begin with, and your account's email address and the names of your labels. The list is kept in your browser. A mail enters your plan, and so Drive and backups if you use them, only when you add it as a task: its subject, sender and identifier. Your choice of labels is saved with your plan.</li>
+  </ul>
+  <h2>What it reads from GitHub, if you connect it</h2>
+  <ul>
+    <li>You make an access token at GitHub and paste it in. It is kept in your browser and sent only to GitHub. It is not put into your plan, Drive or backups.</li>
+    <li>It reads your user name, the open issues and pull requests assigned to you, and reviews you were asked for. It changes nothing. The list is kept in your browser; something enters your plan only when you add it as a task.</li>
   </ul>
   <h2>What it reads from Google Tasks, if you connect it</h2>
   <ul>
@@ -37,15 +52,17 @@
     <li>It reads your task lists and the open tasks on them: their title, notes, dates, subtasks and a link back to Google.</li>
     <li>They are kept in your browser, so they also show without the internet. A task with a date from today on enters your plan by itself, and so Drive and backups if you use them. Any other task enters it only when you add it. Also saved with your plan are your choices: which lists to show, and their category.</li>
   </ul>
-  <p>All of this goes directly between your browser and Google. It is used only to show your calendar and tasks and for sync. It is not sold, used for advertising, used to train AI models or passed to anyone else. The app's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+  <p>All of this goes directly between your browser and Google or GitHub. It is used only to show your calendar, tasks, mail and issues, to write your time blocks, and for sync. It is not sold, used for advertising, used to train AI models or passed to anyone else. The app's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
 
   <h2>Other companies involved</h2>
-  <p>GitHub Pages delivers the app's files, and Google provides sign-in, Drive, Calendar and Tasks. Like any website, they can see technical details such as your internet address. Their own privacy policies apply. The app has no advertising and no tracking.</p>
+  <p>GitHub Pages delivers the app's files, and Google provides sign-in, Drive, Calendar, Tasks and Gmail. Like any website, they can see technical details such as your internet address. Their own privacy policies apply. The app has no advertising and no tracking.</p>
 
   <h2>How to remove your information</h2>
   <ul>
     <li><b>On a device:</b> clear this site's data in the browser. Download a backup first if you want to keep your plan.</li>
-    <li><b>Calendar events and Google Tasks:</b> choose "Stop on this device" in Settings.</li>
+    <li><b>Calendar events, Google Tasks and Gmail:</b> choose "Stop on this device" in Settings.</li>
+    <li><b>Time blocks in Google:</b> stop them in Settings, then delete the "Time blocks" calendar in Google Calendar.</li>
+    <li><b>GitHub:</b> choose "Forget the token" in Settings, and delete the token at GitHub.</li>
     <li><b>In Drive:</b> disconnect sync in the app, then delete the "Throughline" folder.</li>
     <li><b>Google's permission:</b> remove the app at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
   </ul>
