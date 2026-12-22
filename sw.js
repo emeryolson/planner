@@ -1,5 +1,5 @@
 /* Keeps the whole app on the device, so it opens without the internet. The build fills in the two lines below. */
-const VERSION = '84169d53efbe';
+const VERSION = '7e6323b1b56d';
 const FILES = ["./", "assets/index-ClXyLsVR.js", "assets/index-DckWqAYw.css", "assets/instrument-sans-latin-ext-wght-normal-B5bTHO_g.woff2", "assets/instrument-sans-latin-wght-normal-BbzFLZTg.woff2", "assets/sample-BOoEVSfV.js", "icons/192.png", "icons/512.png", "icons/apple.png", "icons/mask.png", "manifest.webmanifest"];
 const NAME = `throughline-app ${self.registration.scope} ${VERSION}`;
 const ours = (k) => k.startsWith(`throughline-app ${self.registration.scope} `);
@@ -12,6 +12,7 @@ self.addEventListener('message', (e) => { if (e.data === 'use-new-version') self
 self.addEventListener('fetch', (e) => {
   const u = new URL(e.request.url);
   if (e.request.method !== 'GET' || u.origin !== location.origin || !u.href.startsWith(self.registration.scope)) return; // Google is never touched
+  if (e.request.mode === 'navigate' && !['', 'index.html'].includes(u.href.split(/[?#]/)[0].slice(self.registration.scope.length))) return; // the privacy page is a page of its own
   e.respondWith((async () => {
     const c = await caches.open(NAME), hit = await c.match(e.request.mode === 'navigate' ? './' : e.request, { ignoreSearch: true });
     return hit ?? fetch(e.request);
