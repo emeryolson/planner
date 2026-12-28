@@ -1,6 +1,6 @@
 /* Keeps the whole app on the device, so it opens without the internet. The build fills in the two lines below. */
-const VERSION = 'f9363fb5386d';
-const FILES = ["./", "assets/index-8GEXnnJE.js", "assets/index-BwTttiB5.css", "assets/instrument-sans-latin-ext-wght-normal-B5bTHO_g.woff2", "assets/instrument-sans-latin-wght-normal-BbzFLZTg.woff2", "assets/sample-CcXvQTIE.js", "icons/192.png", "icons/512.png", "icons/apple.png", "icons/mask.png", "manifest.webmanifest"];
+const VERSION = 'c588483f5159';
+const FILES = ["./", "assets/index-BNICUcJl.js", "assets/index-BcWmxI4q.css", "assets/instrument-sans-latin-ext-wght-normal-B5bTHO_g.woff2", "assets/instrument-sans-latin-wght-normal-BbzFLZTg.woff2", "assets/sample-t9Nvg0Kf.js", "icons/192.png", "icons/512.png", "icons/apple.png", "icons/mask.png", "manifest.webmanifest"];
 const NAME = `throughline-app ${self.registration.scope} ${VERSION}`;
 const ours = (k) => k.startsWith(`throughline-app ${self.registration.scope} `);
 
